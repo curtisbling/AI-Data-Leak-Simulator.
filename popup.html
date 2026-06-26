@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Data Leak Simulator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 260px;
+            padding: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+        }
+
+        button {
+            padding: 8px;
+            margin-top: 10px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        #report {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>AI Data Leak Simulator</h2>
+
+<div id="report">
+No leak detected yet.
+</div>
+
+<button id="generateReport">
+Generate PDF Report
+</button>
+
+<script src="popup.js"></script>
+
+</body>
+
+<script src="jspdf.umd.min.js"></script>
+<script src="report_generator.js"></script>
+<script src="popup.js"></script>
+</html>

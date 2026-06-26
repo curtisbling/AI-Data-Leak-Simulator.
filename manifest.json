@@ -1,0 +1,30 @@
+{
+"manifest_version": 3,
+"name": "AI Data Leak Simulator",
+"version": "1.0",
+"description": "Simulate data leaks using AI to understand potential vulnerabilities, improve security measures and generates reports.",
+"permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "downloads"
+],
+"host_permissions": [
+    "<all_urls>"
+],
+"background": {
+    "service_worker": "background.js",
+    "type": "module"
+},
+"action": {
+    "default_popup": "popup.html"
+},
+"content_scripts": [
+    {
+        "matches": ["<all_urls>"],
+        "js": ["content.js"]
+    }
+]
+
+
+}
